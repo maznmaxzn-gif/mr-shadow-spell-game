@@ -1,0 +1,20 @@
+# Secrets and local config — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+*secret*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies and build output (game ships as a single index.html)
+node_modules/
+dist/
+build/
+*.log
